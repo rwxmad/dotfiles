@@ -3,9 +3,7 @@ pragma Singleton
 import QtQuick
 import Quickshell
 
-// Gruvbox dark
 Singleton {
-  // Backgrounds, darkest to lightest
   readonly property color bg0Hard: "#1d2021"
   readonly property color bg0: "#282828"
   readonly property color bg0Soft: "#32302f"
@@ -16,7 +14,6 @@ Singleton {
 
   readonly property color gray: "#928374"
 
-  // Foregrounds, lightest to darkest
   readonly property color fg0: "#fbf1c7"
   readonly property color fg1: "#ebdbb2"
   readonly property color fg2: "#d5c4a1"
@@ -39,7 +36,6 @@ Singleton {
   readonly property color brightAqua: "#8ec07c"
   readonly property color brightOrange: "#fe8019"
 
-  // Roles used across the bar
   readonly property color background: bg0
   readonly property color foreground: fg1
   readonly property color dim: Qt.darker(foreground, 1.4)
