@@ -7,7 +7,7 @@ hl.window_rule({ float = true, center = true, size = { 875, 600 }, match = {
 hl.window_rule({
   tag = '+floating-window',
   match = {
-    class = '(dev.rwxmad.bluetui|dev.rwxmad.impala|dev.rwxmad.wiremix|com.gabm.satty|imv|mpv)',
+    class = '(dev.rwxmad.bluetui|dev.rwxmad.wiremix|com.gabm.satty|imv|mpv)',
   },
 })
 
@@ -29,12 +29,13 @@ hl.window_rule({
   },
 })
 
--- yazi
+-- yazi, also as the file picker (xdg-desktop-portal-termfilechooser)
 hl.window_rule({
   float = true,
+  center = true,
   size = { 'monitor_w * 0.5', 'monitor_h * 0.5' },
   match = {
-    class = '^(dev.rwxmad.yazi)$',
+    class = '^(dev.rwxmad.yazi|dev.rwxmad.filepicker)$',
   },
 })
 
